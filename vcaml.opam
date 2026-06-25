@@ -14,7 +14,7 @@ run-test: [
   ["./run-tests-in-opam.sh" name jobs]
 ]
 depends: [
-  "ocaml" {>= "5.1.0"}
+  "ocaml" {>= "5.5.0"}
   "async"
   "async_kernel"
   "async_unix"
@@ -30,11 +30,11 @@ depends: [
   "ppx_optcomp"
   "semantic_version"
   "textutils"
-  "angstrom"                   {>= "0.15.0"}
+  "angstrom" {>= "0.16.1"}
   "angstrom-async"             {>= "0.15.0"}
   "bigstringaf"
   "dune"                       {>= "3.17.0"}
-  "faraday"                    {>= "0.8.1"}
+  "faraday" {>= "0.8.2"}
   "re"                         {>= "1.8.0"}
 ]
 available: arch != "x86_32"
