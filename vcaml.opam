@@ -15,27 +15,27 @@ run-test: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "async"
-  "async_kernel"
-  "async_unix"
-  "base_trie"
-  "core"
-  "core_kernel"
-  "core_unix"
-  "expect_test_helpers_async"
-  "expect_test_helpers_base"
-  "jsonaf"
-  "man_in_the_middle_debugger"
-  "ppx_jane"
-  "ppx_optcomp"
-  "semantic_version"
-  "textutils"
+  "async" {>= "v0.18~" & < "v0.19~"}
+  "async_kernel" {>= "v0.18~" & < "v0.19~"}
+  "async_unix" {>= "v0.18~" & < "v0.19~"}
+  "base_trie" {>= "v0.18~" & < "v0.19~"}
+  "core" {>= "v0.18~" & < "v0.19~"}
+  "core_kernel" {>= "v0.18~" & < "v0.19~"}
+  "core_unix" {>= "v0.18~" & < "v0.19~"}
+  "expect_test_helpers_async" {>= "v0.18~" & < "v0.19~"}
+  "expect_test_helpers_base" {>= "v0.18~" & < "v0.19~"}
+  "jsonaf" {>= "v0.18~" & < "v0.19~"}
+  "man_in_the_middle_debugger" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
+  "ppx_optcomp" {>= "v0.18~" & < "v0.19~"}
+  "semantic_version" {>= "v0.18~" & < "v0.19~"}
+  "textutils" {>= "v0.18~" & < "v0.19~"}
   "angstrom" {>= "0.16.1"}
-  "angstrom-async"             {>= "0.15.0"}
+  "angstrom-async" {>= "0.15.0"}
   "bigstringaf"
-  "dune"                       {>= "3.17.0"}
+  "dune" {>= "3.17.0"}
   "faraday" {>= "0.8.2"}
-  "re"                         {>= "1.8.0"}
+  "re" {>= "1.8.0"}
 ]
 available: arch != "x86_32"
 synopsis: "OCaml bindings for the Neovim API"
