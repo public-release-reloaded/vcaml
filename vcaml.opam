@@ -3,7 +3,7 @@ maintainer: "Jane Street developers"
 authors: ["Jane Street Group, LLC"]
 homepage: "https://github.com/public-release-reloaded/vcaml"
 bug-reports: "https://github.com/public-release-reloaded/vcaml/issues"
-dev-repo: "git+https://github.com/public-release-reloaded/vcaml.git#v0.18_preview.130.100+614+reloaded"
+dev-repo: "git+https://github.com/public-release-reloaded/vcaml.git#v0.18_preview.130.106+341+reloaded"
 doc: "https://ocaml.janestreet.com/ocaml-core/latest/doc/vcaml/index.html"
 license: "MIT"
 x-maintenance-intent: ["(latest)"]
